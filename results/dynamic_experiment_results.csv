@@ -1,0 +1,4 @@
+﻿vertices,edges_before,edges_after,removed_edges,added_edges,old_communities,new_communities,execution_time,CONTINUED,NEW,DISAPPEARED,SPLIT,MERGE
+100,194,194,5,5,10,10,0.039050099439918995,8,0,0,2,1
+500,2003,2003,60,60,13,15,0.2671672999858856,5,4,2,6,3
+1000,6397,6397,191,191,12,14,1.5251250993460417,5,9,7,0,0
